@@ -1,0 +1,232 @@
+{
+  "heading": "Conjunctions",
+  "topics": [
+    {
+      "heading": "Conjunctions",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which conjunction completes the sentence?<br> \"I wanted to play soccer, ___ it started raining.\"",
+    "options": [
+      { "text": "and" },
+      { "text": "but" },
+      { "text": "because" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Identify the coordinating conjunction:<br> \"She enjoys reading books and writing stories.\"",
+    "options": [
+      { "text": "enjoys" },
+      { "text": "and" },
+      { "text": "writing" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Choose the correct conjunction:<br> \"Should we walk to school ___ take the bus?\"",
+    "options": [
+      { "text": "or" },
+      { "text": "so" },
+      { "text": "for" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which word is a subordinating conjunction?",
+    "options": [
+      { "text": "if" },
+      { "text": "and" },
+      { "text": "but" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Complete the sentence:<br> \"___ you finish your homework, you can play outside.\"",
+    "options": [
+      { "text": "Although" },
+      { "text": "After" },
+      { "text": "Unless" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Identify the subordinating conjunction:<br> \"Because it was cold, we wore jackets.\"",
+    "options": [
+      { "text": "Because" },
+      { "text": "was" },
+      { "text": "wore" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Which pair is correlative?",
+    "options": [
+      { "text": "when/if" },
+      { "text": "and/but" },
+      { "text": "either/or" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Complete the sentence:<br> \"___ my brother ___ my sister can drive.\"",
+    "options": [
+      { "text": "Not only/but and" },
+      { "text": "Neither/nor" },
+      { "text": "Both/or" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Which sentence uses correlative conjunctions correctly?",
+    "options": [
+      { "text": "Both the cat and the dog is sleeping." },
+      { "text": "Either come now or stay home." },
+      { "text": "Not only she sings but dances." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "What type of conjunction is \"although\"?",
+    "options": [
+      { "text": "coordinating" },
+      { "text": "correlative" },
+      { "text": "subordinating" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "Spot the error:<br> \"Neither my mom or my dad is home.\"",
+    "options": [
+      { "text": "Neither" },
+      { "text": "or" },
+      { "text": "is" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Identify the conjunction:<br> \"We stayed inside since it was storming.\"",
+    "options": [
+      { "text": "since" },
+      { "text": "We" },
+      { "text": "was" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Spot the error:<br> \"I like both apples nor oranges.\"",
+    "options": [
+      { "text": "like" },
+      { "text": "both" },
+      { "text": "nor" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Which sentence is correct according to the correlative conjunction?",
+    "options": [
+      { "text": "She's not only smart but funny." },
+      { "text": "She's not only smart but also funny." },
+      { "text": "She's not only smart and funny." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Choose the best conjunction:<br> \"I'm hungry, ___ I'll eat a snack.\"",
+    "options": [
+      { "text": "so" },
+      { "text": "but" },
+      { "text": "although" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Which completes the sentence?<br> \"___ you study, you'll do well on the test.\"",
+    "options": [
+      { "text": "If" },
+      { "text": "But" },
+      { "text": "Nor" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Identify the conjunction type in:<br> \"<b style='color:blue'>Whether</b> we win <b style='color:blue'>or</b> lose, we'll try our best.\"",
+    "options": [
+      { "text": "coordinating" },
+      { "text": "subordinating" },
+      { "text": "correlative" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Which sentence has two conjunctions?",
+    "options": [
+      { "text": "I ran fast but missed the bus." },
+      { "text": "After we ate, we played and sang." },
+      { "text": "Both cats and dogs make good pets." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "What does \"yet\" show?",
+    "options": [
+      { "text": "addition" },
+      { "text": "contrast" },
+      { "text": "choice" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Which is a subordinating conjunction?",
+    "options": [
+      { "text": "while" },
+      { "text": "for" },
+      { "text": "yet" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word narrative mean?",
+    "options": [
+      { "text": "A kind of picture or drawing" },
+      { "text": "A story or description of events" },
+      { "text": "A fun activity to play with friends" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the word graphic mean?",
+    "options": [
+      { "text": "A picture or image used to show something" },
+      { "text": "A long story with many characters" },
+      { "text": "A sale at the shopping mall" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
